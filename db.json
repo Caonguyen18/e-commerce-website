@@ -1,0 +1,610 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Áo thun nam cổ tròn",
+      "price": 200000,
+      "salePrice": 150000,
+      "image": "/img/products/ao_thun_nam_co_tron.png",
+      "categoryIds": [
+        1
+      ],
+      "description": "Áo thun chất liệu cotton co giãn, thoáng mát.",
+      "stock": 50,
+      "rating": 4.5,
+      "sold": 120
+    },
+    {
+      "id": "2",
+      "name": "Quần jeans nữ dáng ôm",
+      "price": 450000,
+      "salePrice": 390000,
+      "image": "/img/products/quan_jeans_nu_dang_om.png",
+      "categoryIds": [
+        2
+      ],
+      "description": "Quần jeans mềm mại, co giãn nhẹ, tôn dáng.",
+      "stock": 40,
+      "rating": 4.7,
+      "sold": 90
+    },
+    {
+      "id": "3",
+      "name": "Giày sneaker thể thao nam",
+      "price": 650000,
+      "salePrice": 550000,
+      "image": "/img/products/giay_the_thao_nam.png",
+      "categoryIds": [
+        4,
+        1
+      ],
+      "description": "Giày sneaker đế cao su chống trượt, kiểu dáng trẻ trung.",
+      "stock": 30,
+      "rating": 4.6,
+      "sold": 150
+    },
+    {
+      "id": "4",
+      "name": "Túi xách nữ thời trang",
+      "price": 350000,
+      "salePrice": 300000,
+      "image": "/img/products/tui_xach_nu_thoi_trang.png",
+      "categoryIds": [
+        2,
+        5
+      ],
+      "description": "Túi xách nữ chất liệu da PU cao cấp, bền đẹp.",
+      "stock": 25,
+      "rating": 4.3,
+      "sold": 70
+    },
+    {
+      "id": "5",
+      "name": "Mũ lưỡi trai nam nữ",
+      "price": 120000,
+      "salePrice": 100000,
+      "image": "/img/products/mu_luoi_trai_nam_nu.png",
+      "categoryIds": [
+        5,
+        1,
+        2
+      ],
+      "description": "Mũ lưỡi trai vải kaki, dễ phối đồ.",
+      "stock": 80,
+      "rating": 4.2,
+      "sold": 65
+    },
+    {
+      "id": "6",
+      "name": "Đồng hồ đeo tay nam",
+      "price": 1200000,
+      "salePrice": 990000,
+      "image": "/img/products/dong_ho_deo_tay_nam.png",
+      "categoryIds": [
+        5,
+        1
+      ],
+      "description": "Đồng hồ dây da chống nước, phong cách lịch lãm.",
+      "stock": 20,
+      "rating": 4.8,
+      "sold": 200
+    },
+    {
+      "id": "7",
+      "name": "Áo sơ mi trắng nữ",
+      "price": 300000,
+      "salePrice": 270000,
+      "image": "/img/products/ao_so_mi_trang_nu.png",
+      "categoryIds": [
+        2
+      ],
+      "description": "Áo sơ mi trắng thanh lịch, chất liệu thoáng mát.",
+      "stock": 40,
+      "rating": 4.4,
+      "sold": 85
+    },
+    {
+      "id": "8",
+      "name": "Quần short jean nam",
+      "price": 280000,
+      "salePrice": 250000,
+      "image": "/img/products/quan_short_nam.png",
+      "categoryIds": [
+        1
+      ],
+      "description": "Quần short năng động, thoải mái cho mùa hè.",
+      "stock": 35,
+      "rating": 4.3,
+      "sold": 72
+    },
+    {
+      "id": "9",
+      "name": "Giày cao gót nữ",
+      "price": 500000,
+      "salePrice": 450000,
+      "image": "/img/products/giay_cao_got_nu.png",
+      "categoryIds": [
+        2,
+        6
+      ],
+      "description": "Giày cao gót thời trang, giúp tôn dáng.",
+      "stock": 28,
+      "rating": 4.6,
+      "sold": 98
+    },
+    {
+      "id": "10",
+      "name": "Túi đeo chéo nhỏ gọn",
+      "price": 220000,
+      "salePrice": 190000,
+      "image": "/img/products/tui_deo_cheo.png",
+      "categoryIds": [
+        5,
+        1
+      ],
+      "description": "Túi đeo chéo tiện lợi, kiểu dáng unisex.",
+      "stock": 60,
+      "rating": 4.1,
+      "sold": 64
+    },
+    {
+      "id": "11",
+      "name": "Kính mát thời trang nam",
+      "price": 300000,
+      "salePrice": 250000,
+      "image": "/img/products/kinh_mat_thoi_trang_nam.png",
+      "categoryIds": [
+        5,
+        1
+      ],
+      "description": "Kính mát chống tia UV, thiết kế hiện đại.",
+      "stock": 45,
+      "rating": 4.5,
+      "sold": 90
+    },
+    {
+      "id": "12",
+      "name": "Áo hoodie oversize",
+      "price": 420000,
+      "salePrice": 380000,
+      "image": "/img/products/ao_hoodie_oversize.png",
+      "categoryIds": [
+        1,
+        2
+      ],
+      "description": "Áo hoodie dày dặn, phong cách cá tính.",
+      "stock": 38,
+      "rating": 4.7,
+      "sold": 110
+    },
+    {
+      "id": "13",
+      "name": "Quần legging tập gym nữ",
+      "price": 350000,
+      "salePrice": 320000,
+      "image": "/img/products/quan_legging_nu.png",
+      "categoryIds": [
+        2,
+        4
+      ],
+      "description": "Legging co giãn, thấm hút mồ hôi tốt.",
+      "stock": 32,
+      "rating": 4.6,
+      "sold": 89
+    },
+    {
+      "id": "14",
+      "name": "Balo laptop chống nước",
+      "price": 480000,
+      "salePrice": 430000,
+      "image": "/img/products/backpack1.jpg",
+      "categoryIds": [
+        5
+      ],
+      "description": "Balo đa năng, bảo vệ laptop tốt.",
+      "stock": 22,
+      "rating": 4.5,
+      "sold": 75
+    },
+    {
+      "id": "15",
+      "name": "Đồng hồ thông minh",
+      "price": 1500000,
+      "salePrice": 1350000,
+      "image": "/img/products/smartwatch1.jpg",
+      "categoryIds": [
+        5
+      ],
+      "description": "Đồng hồ theo dõi sức khỏe, kết nối Bluetooth.",
+      "stock": 18,
+      "rating": 4.9,
+      "sold": 210
+    },
+    {
+      "id": "16",
+      "name": "Giày boot nữ cổ ngắn",
+      "price": 680000,
+      "salePrice": 620000,
+      "image": "/img/products/boots1.jpg",
+      "categoryIds": [
+        6,
+        2
+      ],
+      "description": "Boot nữ cá tính, chất liệu da cao cấp.",
+      "stock": 20,
+      "rating": 4.4,
+      "sold": 77
+    },
+    {
+      "id": "17",
+      "name": "Khăn choàng cổ len dệt",
+      "price": 200000,
+      "salePrice": 180000,
+      "image": "/img/products/scarf1.jpg",
+      "categoryIds": [
+        5
+      ],
+      "description": "Khăn choàng ấm áp, thời trang mùa đông.",
+      "stock": 55,
+      "rating": 4.2,
+      "sold": 52
+    },
+    {
+      "id": "18",
+      "name": "Áo blazer nam Hàn Quốc",
+      "price": 800000,
+      "salePrice": 720000,
+      "image": "/img/products/blazer1.jpg",
+      "categoryIds": [
+        1
+      ],
+      "description": "Áo blazer kiểu dáng Hàn Quốc, thanh lịch.",
+      "stock": 26,
+      "rating": 4.6,
+      "sold": 99
+    },
+    {
+      "id": "19",
+      "name": "Túi tote vải canvas",
+      "price": 190000,
+      "salePrice": 160000,
+      "image": "/img/products/tote1.jpg",
+      "categoryIds": [
+        5
+      ],
+      "description": "Túi tote phong cách eco, nhẹ và bền.",
+      "stock": 48,
+      "rating": 4.3,
+      "sold": 66
+    },
+    {
+      "id": "20",
+      "name": "Mũ len unisex mùa đông",
+      "price": 140000,
+      "salePrice": 120000,
+      "image": "/img/products/hat2.jpg",
+      "categoryIds": [
+        5
+      ],
+      "description": "Mũ len giữ ấm, unisex dễ phối đồ.",
+      "stock": 60,
+      "rating": 4.4,
+      "sold": 81
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Nam",
+      "description": "Thời trang dành cho nam giới, bao gồm áo thun, sơ mi, quần jean và phụ kiện.",
+      "imageUrl": "/img/categories/man.png"
+    },
+    {
+      "id": "2",
+      "name": "Nữ",
+      "description": "Trang phục thời trang nữ hiện đại và thanh lịch, bao gồm váy, áo, phụ kiện.",
+      "imageUrl": "/img/categories/woman.png"
+    },
+    {
+      "id": "3",
+      "name": "Trẻ em",
+      "description": "Quần áo đáng yêu cho bé trai và bé gái từ 1 đến 12 tuổi.",
+      "imageUrl": "/img/categories/kid.png"
+    },
+    {
+      "id": "4",
+      "name": "Thể thao",
+      "description": "Trang phục và phụ kiện thể thao, phù hợp cho tập gym, chạy bộ, yoga.",
+      "imageUrl": "/img/categories/sport.png"
+    },
+    {
+      "id": "5",
+      "name": "Phụ kiện",
+      "description": "Túi xách, nón, kính mát và các phụ kiện thời trang khác.",
+      "imageUrl": "/img/categories/accessory.png"
+    },
+    {
+      "id": "6",
+      "name": "Giày dép",
+      "description": "Giày thể thao, giày cao gót, dép sandal và các loại giày dép khác.",
+      "imageUrl": "/img/categories/shoes.png"
+    },
+    {
+      "id": "7",
+      "name": "Đồ lót",
+      "description": "Đồ lót nam nữ, bao gồm áo ngực, quần lót, đồ ngủ.",
+      "imageUrl": "/img/categories/underwear.png"
+    }
+  ],
+  "cart_items": [
+    {
+      "id": "6a96",
+      "productId": "2",
+      "quantity": 1,
+      "userId": "1"
+    },
+    {
+      "id": "ddb5",
+      "productId": "5",
+      "quantity": 1,
+      "userId": "1"
+    },
+    {
+      "id": "49a5",
+      "productId": "5",
+      "quantity": 2,
+      "userId": "2"
+    },
+    {
+      "id": "3596",
+      "productId": "1",
+      "quantity": 20,
+      "userId": "2"
+    },
+    {
+      "id": "5e90",
+      "productId": "3",
+      "quantity": 1,
+      "userId": "2"
+    },
+    {
+      "id": "7940",
+      "productId": "7",
+      "quantity": 2,
+      "userId": "2"
+    },
+    {
+      "id": "9b6f",
+      "productId": "11",
+      "quantity": 1,
+      "userId": "2"
+    },
+    {
+      "id": "cd94",
+      "productId": "3",
+      "quantity": 1,
+      "userId": "1"
+    },
+    {
+      "id": "dbc9",
+      "productId": "8",
+      "quantity": 2,
+      "userId": "4849"
+    },
+    {
+      "id": "ad8c",
+      "productId": "2",
+      "quantity": 2,
+      "userId": "4849"
+    },
+    {
+      "id": "a4cc",
+      "productId": "4",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "e518",
+      "productId": "5",
+      "quantity": 2,
+      "userId": "4849"
+    },
+    {
+      "id": "282e",
+      "productId": "6",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "fc75",
+      "productId": "7",
+      "quantity": 2,
+      "userId": "4849"
+    },
+    {
+      "id": "b3fd",
+      "productId": "14",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "9780",
+      "productId": "16",
+      "quantity": 20,
+      "userId": "4849"
+    },
+    {
+      "id": "7aee",
+      "productId": "17",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "47e9",
+      "productId": "20",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "73f7",
+      "productId": "1",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "18ff",
+      "productId": "3",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "b645",
+      "productId": "9",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "2cef",
+      "productId": "10",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "704a",
+      "productId": "11",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "0b4d",
+      "productId": "12",
+      "quantity": 1,
+      "userId": "4849"
+    },
+    {
+      "id": "1fe3",
+      "productId": "1",
+      "quantity": 1,
+      "userId": "06b6"
+    },
+    {
+      "id": "72d7",
+      "productId": "2",
+      "quantity": 1,
+      "userId": "06b6"
+    },
+    {
+      "id": "2353",
+      "productId": "2",
+      "quantity": 37,
+      "userId": "3307"
+    },
+    {
+      "id": "242b",
+      "productId": "3",
+      "quantity": 1,
+      "userId": "3307"
+    },
+    {
+      "id": "cfaf",
+      "productId": "5",
+      "quantity": 1,
+      "userId": "3307"
+    },
+    {
+      "id": "5cfd",
+      "productId": "6",
+      "quantity": 1,
+      "userId": "3307"
+    },
+    {
+      "id": "4f84",
+      "productId": "8",
+      "quantity": 1,
+      "userId": "3307"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Nguyen Van A",
+      "email": "admin@example.com",
+      "password": "123456",
+      "role": "admin",
+      "avatar": "/img/avatars/default-avatar.png"
+    },
+    {
+      "id": "2",
+      "name": "Le Thi B",
+      "email": "user@example.com",
+      "password": "123456",
+      "role": "customer",
+      "avatar": "/img/avatars/girl1.png"
+    },
+    {
+      "id": "3",
+      "name": "Tran Van C",
+      "email": "test@example.com",
+      "password": "password",
+      "role": "customer",
+      "avatar": "/img/avatars/default-avatar.png"
+    },
+    {
+      "id": "4849",
+      "name": "Nguyễn Văn Cao",
+      "email": "cao@gmail.com",
+      "password": "123456",
+      "role": "customer",
+      "avatar": "/img/avatars/default-avatar.png"
+    },
+    {
+      "id": "06b6",
+      "name": "ca",
+      "email": "ca@gmail.o",
+      "password": "Caonguyen@1801",
+      "role": "customer",
+      "avatar": "/img/avatars/default-avatar.png"
+    },
+    {
+      "id": "67f6",
+      "name": "câ",
+      "email": "co@gmail.com",
+      "password": "Caonguyen!12",
+      "role": "customer",
+      "avatar": "/img/avatars/default-avatar.png"
+    },
+    {
+      "id": "a098",
+      "name": "cao",
+      "email": "cao@m.com",
+      "password": "Caonguyen@1",
+      "role": "customer",
+      "avatar": "/img/avatars/default-avatar.png"
+    },
+    {
+      "id": "3307",
+      "name": "ca",
+      "email": "o@gmail.coma",
+      "password": "123456aa@13dC",
+      "role": "customer",
+      "avatar": "/img/avatars/default-avatar.png"
+    }
+  ],
+  "banners": [
+    {
+      "id": "1",
+      "image": "/img/banners/banner1.png",
+      "link": "/"
+    },
+    {
+      "id": "2",
+      "image": "/img/banners/banner2.png",
+      "link": "/"
+    },
+    {
+      "id": "3",
+      "image": "/img/banners/banner3.png",
+      "link": "/"
+    }
+  ]
+}
